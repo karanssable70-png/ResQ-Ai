@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s1",
+    "name": "Riverfront Community Shelter",
+    "latitude": 19.0762,
+    "longitude": 72.8777,
+    "capacity": 420,
+    "occupancy": 260,
+    "supported_emergencies": ["flood", "storm", "earthquake"]
+  },
+  {
+    "id": "s2",
+    "name": "Northside Emergency Hall",
+    "latitude": 19.0893,
+    "longitude": 72.8656,
+    "capacity": 300,
+    "occupancy": 190,
+    "supported_emergencies": ["fire", "medical", "earthquake"]
+  },
+  {
+    "id": "s3",
+    "name": "Metro Relief Camp A",
+    "latitude": 19.1021,
+    "longitude": 72.8454,
+    "capacity": 520,
+    "occupancy": 380,
+    "supported_emergencies": ["flood", "fire", "storm", "medical"]
+  },
+  {
+    "id": "s4",
+    "name": "Harborline Rescue Center",
+    "latitude": 19.033,
+    "longitude": 72.8466,
+    "capacity": 180,
+    "occupancy": 120,
+    "supported_emergencies": ["flood", "storm", "medical"]
+  },
+  {
+    "id": "s5",
+    "name": "Central Stadium Evac Hub",
+    "latitude": 19.055,
+    "longitude": 72.83,
+    "capacity": 800,
+    "occupancy": 610,
+    "supported_emergencies": ["flood", "fire", "earthquake", "storm", "medical"]
+  }
+]

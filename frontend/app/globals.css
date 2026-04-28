@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-slate-100;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-700/60 bg-panel p-4 shadow-glow;
+}
+
+.pill {
+  @apply rounded-full border border-slate-600 px-3 py-1 text-xs text-slate-300;
+}
+
+.glass {
+  @apply border border-white/15 bg-white/5 backdrop-blur-xl;
+}
+
+.siren-alert {
+  position: relative;
+  overflow: hidden;
+}
+
+.siren-alert::after {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(120deg, transparent 35%, rgba(239, 68, 68, 0.35) 50%, transparent 65%);
+  animation: sweep 2.4s linear infinite;
+}
+
+@keyframes sweep {
+  from {
+    transform: translateX(-60%) rotate(8deg);
+  }
+  to {
+    transform: translateX(60%) rotate(8deg);
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "i-1001",
+    "title": "Flash flood near subway underpass",
+    "category": "flood",
+    "severity": "High",
+    "latitude": 19.0698,
+    "longitude": 72.8726,
+    "timestamp": "2026-04-28T10:24:00Z"
+  },
+  {
+    "id": "i-1002",
+    "title": "Forest-edge fire spread warning",
+    "category": "fire",
+    "severity": "Critical",
+    "latitude": 19.0951,
+    "longitude": 72.8511,
+    "timestamp": "2026-04-28T10:36:00Z"
+  },
+  {
+    "id": "i-1003",
+    "title": "Apartment collapse injury cluster",
+    "category": "medical",
+    "severity": "High",
+    "latitude": 19.0462,
+    "longitude": 72.8337,
+    "timestamp": "2026-04-28T10:42:00Z"
+  },
+  {
+    "id": "i-1004",
+    "title": "Aftershock tremors reported city west",
+    "category": "earthquake",
+    "severity": "Medium",
+    "latitude": 19.0888,
+    "longitude": 72.8265,
+    "timestamp": "2026-04-28T10:47:00Z"
+  }
+]
